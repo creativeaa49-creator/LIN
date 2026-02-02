@@ -1,0 +1,7 @@
+{
+  "name": "LINTAU BATUAH V1.3",
+  "description": "Brankas Digital Warisan Budaya Nagari Lintau. Arsip permanen untuk sejarah, tradisi, dan filosofi Minangkabau.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
